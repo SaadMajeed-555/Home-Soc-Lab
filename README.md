@@ -39,7 +39,22 @@ Kali Linux (Attacker)
 4. Simulated an SSH brute-force attack from Kali using Hydra against the Linux VM
 5. Investigated alerts, distinguishing true positives from false positives
 6. Documented findings below
+## Screenshots
 
+**Agents connected and active:**
+![Agents Active](agents-active.png)
+
+**Dashboard overview (alerts summary):**
+![Dashboard Overview](dashboard-overview.png)
+
+**Brute-force detection (rule 40111):**
+![Brute Force Alert](brute-force-alert.png)
+
+**False positive investigation (rule 92213):**
+![False Positive](false-positive-92213.png)
+
+**False positive investigation (rule 92213):**
+![False Positive](false-positive1-92213.png)
 ## Findings & Investigations
 
 See [`findings.md`](findings.md) for the full incident log, including:
